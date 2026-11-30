@@ -4,7 +4,9 @@ Aplicación web para llevar los insumos, las entradas, los ajustes, las recetas 
 
 Proyecto de la asignatura Desarrollo de aplicaciones web (Corporación Universitaria Iberoamericana). Continúa la propuesta de la Actividad 2 y corresponde a la Actividad 4, Tecnología front end en la construcción de una aplicación web II.
 
-Equipo: Ariana Calderón Fuentes y Santiago Duque Mora.
+Equipo: Ariana Calderón Fuentes ([Aricf1010](https://github.com/Aricf1010)) y Santiago Duque Mora ([Dumo04](https://github.com/Dumo04)).
+
+La pantalla de alertas se integró desde la rama `ariana/alertas-existencias` con el [pull request 1](https://github.com/Dumo04/inventario-gastronomico/pull/1).
 
 ## Tecnologías
 
@@ -41,7 +43,7 @@ frontend/
     api/cliente.js     Cliente Axios con interceptores
     contexto/          SesionContext (useContext) e InventarioContext (useReducer)
     componentes/       Navegación, ruta protegida y avisos
-    paginas/           Inicio, Insumos, Movimientos, Recetas, Preparaciones
+    paginas/           Inicio, Insumos, Movimientos, Recetas, Preparaciones, Alertas
 docs/                  Documento de la actividad y diagramas
 ```
 

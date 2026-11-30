@@ -97,4 +97,3 @@ RF01 a RF08 y RF10. Los lotes y las existencias por zona (RF09) quedan para la s
 ## Datos
 
 Los insumos y la receta que aparecen al iniciar son de demostración.
-

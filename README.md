@@ -15,6 +15,14 @@ Equipo: Ariana Calderón Fuentes y Santiago Duque Mora.
 | Cliente | React 18, React Router, Context API, Axios, Vite |
 | Pruebas | `node:test` contra la API con una base en memoria |
 
+## Arquitectura
+
+![Arquitectura de la aplicación](docs/arquitectura.png)
+
+El cliente React habla con la API por HTTP con datos en JSON. La API es la única parte que lee y escribe en la base de datos.
+
+![Modelo de datos](docs/modelo-datos.png)
+
 ## Estructura
 
 ```
@@ -34,7 +42,7 @@ frontend/
     contexto/          SesionContext (useContext) e InventarioContext (useReducer)
     componentes/       Navegación, ruta protegida y avisos
     paginas/           Inicio, Insumos, Movimientos, Recetas, Preparaciones
-docs/                  Documento de la actividad
+docs/                  Documento de la actividad y diagramas
 ```
 
 ## Requisitos

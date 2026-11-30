@@ -6,7 +6,8 @@ const enlaces = [
   { a: '/insumos', texto: 'Insumos' },
   { a: '/movimientos', texto: 'Movimientos' },
   { a: '/recetas', texto: 'Recetas' },
-  { a: '/preparaciones', texto: 'Preparaciones' }
+  { a: '/preparaciones', texto: 'Preparaciones' },
+  { a: '/alertas', texto: 'Alertas' }
 ];
 
 export default function Navegacion() {

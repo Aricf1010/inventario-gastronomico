@@ -9,6 +9,7 @@ import InsumoDetalle from './paginas/InsumoDetalle.jsx';
 import Movimientos from './paginas/Movimientos.jsx';
 import Recetas from './paginas/Recetas.jsx';
 import Preparaciones from './paginas/Preparaciones.jsx';
+import Alertas from './paginas/Alertas.jsx';
 import NoEncontrada from './paginas/NoEncontrada.jsx';
 
 export default function App() {
@@ -46,6 +47,7 @@ export default function App() {
               </RutaProtegida>
             }
           />
+          <Route path="/alertas" element={<Alertas />} />
           <Route path="*" element={<NoEncontrada />} />
         </Routes>
       </main>

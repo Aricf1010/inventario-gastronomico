@@ -50,9 +50,12 @@ export function ProveedorInventario({ children }) {
     return data;
   }
 
+  // Una entrada cambia el costo unitario del insumo y, con él, el costo de las recetas que lo usan:
+  // el insumo se actualiza de inmediato y después se recarga el resto.
   async function registrarMovimiento(datos) {
     const { data } = await api.post('/movimientos', datos);
     despachar({ tipo: 'INSUMO_ACTUALIZADO', insumo: data.insumo });
+    await recargar();
     return data;
   }
 

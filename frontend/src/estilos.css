@@ -104,7 +104,15 @@ input:focus, select:focus, .boton:focus-visible, a:focus-visible { outline: 3px 
 .ayuda, .vacio, .cargando { color: var(--secundario); font-size: 0.9rem; }
 .lista-simple { margin: 0; padding-left: 1.2rem; }
 
+/* Pantallas medianas: la marca y la sesión quedan arriba y los enlaces pasan a una segunda línea. */
+@media (max-width: 900px) {
+  .barra nav { order: 3; flex-basis: 100%; }
+  .selector-rol { margin-left: auto; }
+}
+
 @media (max-width: 600px) {
   .barra-contenido { flex-direction: column; align-items: flex-start; }
+  .barra nav { order: 0; flex-basis: auto; }
+  .selector-rol { margin-left: 0; }
   h1 { font-size: 1.4rem; }
 }
